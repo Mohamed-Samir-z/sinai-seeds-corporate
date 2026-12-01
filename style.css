@@ -446,3 +446,4 @@ table.spec td:first-child{color:var(--muted)}
 .ticks li{padding-inline-start:26px}
 .ticks li:before{content:"✓";border:none;transform:none;top:1px;width:18px;height:18px;font-size:14px;line-height:18px;font-weight:700;color:var(--gold-l);text-align:center}
 .fig img{height:auto}
+.split .fig{width:100%;justify-self:stretch}

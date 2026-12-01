@@ -400,8 +400,9 @@ table.spec td:first-child{color:var(--muted)}
 /* sticky action bar (mobile) */
 .stick{display:none}
 @media(max-width:860px){
+ html,body{overflow-x:clip}
  .stick{display:flex;position:fixed;inset-inline:14px;bottom:12px;z-index:60;height:52px;align-items:center;justify-content:center;border-radius:99px;background:linear-gradient(95deg,#e8d3a4,#c9a24e);color:#1b1206;font-weight:600;font-size:15px;box-shadow:0 12px 30px rgba(0,0,0,.5);transition:transform .3s,opacity .3s}
- body.no-stick .stick,body.at-foot .stick{transform:translateY(90px);opacity:0;pointer-events:none}
+ body.no-stick .stick,body.at-foot .stick,body.stick-off .stick{transform:translateY(90px);opacity:0;pointer-events:none}
  body{padding-bottom:0}
  .foot{padding-bottom:84px}
  .nav{background:#0a1812;border-bottom-color:rgba(255,255,255,.1)}
